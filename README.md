@@ -110,7 +110,7 @@ The dimension-loading Job extracts relevant attributes from the source CSV and s
 |---|---|
 | `dim_car` | Make, model, color, interior, transmission |
 | `dim_seller` | Seller |
-| `dim_localion` | State |
+| `dim_location` | State |
 
 **Main Talend Components:**
 
@@ -150,7 +150,7 @@ Stores vehicle attributes such as manufacturer, model, color, interior, and tran
 
 Stores seller information.
 
-**Dim_Localion**
+**Dim_Location**
 
 Stores geographical information associated with vehicle sales.
 
@@ -177,7 +177,7 @@ Main attributes:
               Dim_Car
                  |
                  |
-Dim_Seller -- Fact_Car_Sales -- Dim_Localion
+Dim_Seller -- Fact_Car_Sales -- Dim_Location
 ```
 
 The fact table connects vehicle sales records with their corresponding car, seller, and location dimensions.
@@ -207,15 +207,15 @@ To explore the report, download the file and open it using Power BI Desktop.
 ## 8. Repository Structure
 
 ```text
-used-cars-data-warehouse/
+used_cars_data_warehouse/
 │
 ├── data/
 │
-├── sql/
-│   └── used_cars_analysis.sql
+├── used_cars_analysis.sql
+│
 │
 ├── powerbi/
-│   └── used_cars_dashboard.pbix
+│   └── used_cars_dashboard.pbix, Dashboard_Image.jfif
 │
 └── README.md
 ```
